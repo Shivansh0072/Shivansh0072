@@ -9,7 +9,7 @@
 
 <!-- Animated typing line -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=4A90D9&center=true&vCenter=true&width=600&lines=Building+computer+vision+%26+ML+projects;Solving+real-world+transit+problems;Learning+by+shipping+and+deploying;Open+to+ML+%2F+AI+internships" alt="typing"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=9FD0FF&center=true&vCenter=true&width=600&lines=Exploring+AI+%26+ML;Looking+for+Internships" alt="typing"/>
 </p>
 
 ## About me

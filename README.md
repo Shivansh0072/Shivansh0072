@@ -4,7 +4,7 @@
 
 <!-- Animated header banner -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Shivansh0072/Shivansh0072/main/fire-header.svg" alt="Shivansh Sharma - ML and AI Developer"/>
+  <img src="https://raw.githubusercontent.com/Shivansh0072/Shivansh0072/main/fire-header.svg" alt="Shivansh Sharma - NIT Hamirpur"/>
 </p>
 
 <!-- Animated typing line -->

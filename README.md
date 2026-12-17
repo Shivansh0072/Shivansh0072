@@ -4,7 +4,7 @@
 
 <!-- Animated header banner -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Shivansh0072/Shivansh0072/main/space-header.svg" alt="Shivansh Sharma, B.Tech Undergrad, NIT Hamirpur"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1500&color=9FD0FF&center=true&vCenter=true&width=700&lines=Engineer+in+the+making;Cooking+some+serious+stuff;Open+to+internships+and+research" alt="typing"/>
 </p>
 
 <!-- Animated typing line -->

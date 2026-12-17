@@ -3,8 +3,9 @@
      Replace every YOUR_USERNAME, YOUR NAME and [bracketed] text. -->
 
 <!-- Animated header banner -->
-# Hi, I'm Shivansh 👋
-### ML & AI Developer | NIT Hamirpur
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Shivansh0072/Shivansh0072/main/fire-header.svg" alt="Shivansh Sharma - ML and AI Developer"/>
+</p>
 
 <!-- Animated typing line -->
 <p align="center">

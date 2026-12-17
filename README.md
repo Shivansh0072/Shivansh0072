@@ -3,9 +3,8 @@
      Replace every YOUR_USERNAME, YOUR NAME and [bracketed] text. -->
 
 <!-- Animated header banner -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f3a5f,100:4a90d9&height=180&section=header&text=Shivansh%20sharma&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=ML%20%26%20AI%20Developer&descAlignY=58&descSize=18" alt="header"/>
-</p>
+# Hi, I'm Shivansh 👋
+### ML & AI Developer | NIT Hamirpur
 
 <!-- Animated typing line -->
 <p align="center">

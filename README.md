@@ -18,14 +18,6 @@ Undergrad at NIT Hamirpur focused on machine learning and applied AI. I like bui
 - Interested in: Aerospace developments, Astronomy, Quantum Mechanics, Astrophotography, Aviation
 - Looking for: ML / AI internships and research collaborations
 
-## Featured projects
-
-| Project | What it does | Tech | Links |
-|---|---|---|---|
-| **GestureBot** | [one line: what it recognizes and what it controls] | [Python, OpenCV, MediaPipe] | [Repo](https://github.com/Shivansh0072/GestureBot) · [Demo](#) |
-| **Docket** | [one line on the problem it solves] | [Repo](https://github.com/Shivansh0072/Docket) · [Demo](#) |
-| **ReTransit** | [one line on the problem it solves] | [Repo](https://github.com/Shivansh0072/ReTransit) |
-
 ## Tech stack
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
